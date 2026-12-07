@@ -64,7 +64,7 @@
 ['linear-gradient(137deg,#22d3ee,#818cf8)','Morgan T.','Engineering Manager','Our team loves it, and support is incredibly responsive.'],
 ['linear-gradient(137deg,#fbbf24,#f472b6)','Casey L.','Customer Success','Ten out of ten. I recommend it to everyone.']];
 const J=['Honestly it changed how our team does the things our team does. We can’t imagine going back to doing them the other way.','We tried everything. Then we tried this, which is also something.','Setup took five minutes. We have been using it ever since, which is a much longer time.','A game changer. The game is different now.','Our team loves it. I asked them and they said yes.','Ten out of ten. Would recommend to anyone who needs to be recommended something.'];
-const k=Math.floor(Math.random()*Q.length);Q[k]=Q[k].slice();Q[k][3]=J[Math.floor(Math.random()*J.length)];
+const k=Math.floor(Math.random()*Q.length);Q[k]=Q[k].slice();Q[k][3]=J[k];
 document.getElementById('c').innerHTML=Q.map(q=>`<figure class="q"><p>“${q[3]}”</p><figcaption class="who"><i class="av" style="background:${q[0]}"></i><div><b>${q[1]}</b><span>${q[2]}</span></div></figcaption></figure>`).join('');}
 </script>
 </body>
