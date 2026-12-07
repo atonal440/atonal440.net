@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Room 6 · Onboarding Checklist</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shrine.css">
+<style>
+.ob{min-height:620px;background:linear-gradient(160deg,#ecfeff,#cffafe 60%,#e0e7ff);display:grid;place-items:center;padding:40px 20px;color:#083344}
+.panel{width:min(460px,100%);background:#fff;border-radius:28px;padding:30px;box-shadow:0 30px 70px rgba(8,51,68,.15)}
+.panel .hi{font-size:14px;color:#0891b2;font-weight:700}
+.panel h2{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:6px 0 16px}
+.bar{height:10px;border-radius:9999px;background:#e0f2fe;overflow:hidden}
+.bar i{display:block;height:100%;width:50%;border-radius:9999px;background:linear-gradient(90deg,#22d3ee,#6366f1)}
+.prog{display:flex;justify-content:space-between;font-size:13px;color:#4b7480;margin:8px 0 18px}
+.step{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;background:#f8fafc;border-radius:18px;padding:14px 16px;margin-bottom:10px;font:15px inherit;color:inherit;cursor:pointer;min-height:56px}
+.step .ck{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;border:2px solid #a5f3fc;font-size:14px;font-weight:800;color:#fff}
+.step.done .ck{background:linear-gradient(137deg,#22d3ee,#6366f1);border:0}
+.step.done{background:#f0fdfa}.step.done span:last-child{color:#4b7480}
+.step small{display:block;font-size:12.5px;color:#0e7490;min-height:0}
+.step.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+</style>
+</head>
+<body>
+<nav class="roombar"><a href="testimonials.html">← Room 5</a><span class="where">Room 6 of 6</span><a href="../index.html#canon">The Canon ↑</a></nav>
+<div class="plinth spot"><div class="object ob"><div class="panel">
+  <div class="hi">Welcome aboard 👋</div>
+  <h2>Let’s get you set up</h2>
+  <div class="bar"><i></i></div>
+  <div class="prog"><span>2 of 4 complete</span><span>50%</span></div>
+  <button class="step done" disabled><span class="ck">✓</span><span>Create your account</span></button>
+  <button class="step done" disabled><span class="ck">✓</span><span>Verify your email</span></button>
+  <button class="step" data-n="0"><span class="ck"></span><div><span>Invite your team</span><small></small></div></button>
+  <button class="step" data-n="1"><span class="ck"></span><div><span>Connect your first integration</span><small></small></div></button>
+</div></div></div>
+
+<section class="label-wrap">
+  <div class="card-label">
+    <h1>Onboarding Checklist (2 of 4 Complete)</h1>
+    <dl><dt>Date</dt><dd>2021 to present</dd><dt>Medium</dt><dd>Progress component, interactive</dd><dt>Size</dt><dd>Four steps</dd><dt>Credit</dt><dd>Gift of everyone</dd></dl>
+  </div>
+  <div class="essay">
+    <h2>Halfway, permanently</h2>
+    <p>Every user passes through the onboarding checklist, and almost every user leaves it partway through. This work shows the checklist at the point where most people leave it: two steps done, two to go, a progress bar at exactly half.</p>
+    <p>The two remaining steps can be clicked. They cannot be completed. The work was found at fifty percent, and the museum maintains it in a state of arrested decay. Nothing is restored, and nothing is allowed to deteriorate further. A completed checklist is dismissed from the interface.</p>
+    <p>The wave emoji in the greeting is the only emoji in the canon. It was present at acquisition.</p>
+    <h3>Conservation note</h3>
+    <p>Visitors sometimes report that they invited their team while standing in this room. No team has arrived.</p>
+  </div>
+</section>
+<a class="next" href="../index.html#canon"><small>You have seen the whole canon</small><b>Return to the manifesto ↑</b></a>
+<script>
+{const msgs=[['This step is not part of the work.','This step is not part of the work.','This step is not part of the work.'],['Integrations are not available in the gallery.','Integrations are not available in the gallery.','Integrations are not available in the gallery.']];
+const tries=[0,0];
+document.querySelectorAll('.step[data-n]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.n;b.querySelector('small').textContent=msgs[n][Math.min(tries[n]++,2)];b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake')}));}
+</script>
+</body>
+</html>

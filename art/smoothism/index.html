@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Smoothism</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: flat, sincere, help-center calm; never winks
+   IDEA: a flawless SaaS landing page that is also an art manifesto
+   PICTURE: blurred blobs, Memphis shapes, the pill itself
+   COLOUR and TYPE: coral / lavender / teal gradients; Plus Jakarta Sans, one Fraunces label voice
+   LAYOUT: hero, preamble, scroll-jacked principles, canon, signup, footer */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf6,#140f24);--ink:light-dark(#1d1638,#f4efff);--soft:light-dark(#6b6290,#b9aee0);--coral:#ff6b6b;--lav:#a78bfa;--teal:#4ecdc4;--sun:#ffe66d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(48px,7vw,112px) max(5vw,16px)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:9999px;padding:12px 22px;font:600 15px/1.2 inherit;border:0;cursor:pointer;text-decoration:none;min-height:44px}
+.pill:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.label{font:500 15px/1.3 Fraunces,Georgia,serif;font-style:italic;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:clamp(48px,8vh,96px) 20px;background:linear-gradient(137deg,#ff8a7a,#c084fc 55%,#5eead4)}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(6vw,-4vh) scale(1.15)}}
+.hero-in{position:relative;z-index:2;max-width:860px;color:#fff}
+#hero h1{font-size:clamp(52px,min(15vw,26vh),176px);font-weight:800;letter-spacing:-.04em;line-height:.9;text-shadow:0 10px 40px rgba(60,20,120,.25)}
+.hero-sub{font-size:clamp(16px,2.2vw,21px);max-width:34ch;margin:clamp(12px,3vh,22px) auto clamp(18px,4vh,30px);opacity:.95}
+.hero-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.p-white{background:#fff;color:#4c1d95;box-shadow:0 10px 30px rgba(76,29,149,.25)}
+.p-ghost{background:rgba(255,255,255,.18);color:#fff;backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.est{margin:clamp(16px,4vh,32px) 0 0;color:#fff;opacity:.85;font-size:14px}
+.memphis{position:absolute;z-index:1;pointer-events:none}
+</style>
+<section id="hero">
+  <div class="blob" style="width:48vw;height:48vw;background:#ffe66d;top:-12vw;left:-8vw"></div>
+  <div class="blob" style="width:40vw;height:40vw;background:#ff6b6b;bottom:-10vw;right:-6vw;animation-delay:-6s"></div>
+  <div class="blob" style="width:30vw;height:30vw;background:#5eead4;top:30%;right:18%;animation-delay:-11s"></div>
+  <svg class="memphis" style="top:5%;left:4%" width="90" height="40" viewBox="0 0 90 40"><path d="M2 20q11-18 22 0t22 0 22 0 22 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>
+  <svg class="memphis" style="top:7%;right:5%" width="60" height="60" viewBox="0 0 60 60"><path d="M30 4 56 52H4z" fill="#ffe66d"/></svg>
+  <svg class="memphis" style="bottom:5%;left:6%" width="70" height="36" viewBox="0 0 70 36"><path d="M2 34a33 33 0 0 1 66 0z" fill="#4c1d95"/></svg>
+  <div class="hero-in">
+    <p class="label" style="color:#fff;opacity:.9">An artistic movement</p>
+    <h1>Smoothism</h1>
+    <p class="hero-sub">The visual language of the commercial web, practiced as a fine art. Nothing has been changed.</p>
+    <div class="hero-ctas">
+      <a class="pill p-white" href="#preamble">Read the manifesto</a>
+      <a class="pill p-ghost" href="#join">Talk to the movement</a>
+    </div>
+    <p class="est">Est. 2024</p>
+  </div>
+</section>
+
+<style>
+#preamble{max-width:760px;margin:0 auto}
+#preamble h2{font-size:clamp(32px,5vw,48px);font-weight:800;letter-spacing:-.02em;margin:10px 0 24px}
+#preamble p{font-size:17px;color:var(--ink);margin:0 0 16px}
+.note{background:light-dark(#f3edff,#221a3d);border-radius:24px;padding:18px 22px;color:var(--soft)!important;font-size:15px!important}
+</style>
+<section class="band" id="preamble">
+  <p class="label">Preamble</p>
+  <h2>About Smoothism</h2>
+  <p>Smoothism is a movement of artists working in the visual language of the commercial web. Our materials are the rounded corner, the gradient fill, the blurred color field, the illustrated figure, and the call to action.</p>
+  <p>We consider these materials complete. We do not use them to say something about something else. When a Smoothist rounds a corner, the corner is the work.</p>
+  <p>Visitors sometimes ask whether the movement is sincere. It is.</p>
+  <p>The following nine principles describe our practice. Each principle is presented in the form it describes.</p>
+  <p class="note">The principles appear in a scroll-managed section. Scrolling will advance them at a pace the movement has found appropriate. You do not need to do anything.</p>
+</section>
+
+<style>
+#tenets{position:relative}
+#stage{position:sticky;top:0;height:100svh;overflow:hidden;transition:background .8s ease}
+.panel{position:absolute;inset:0;display:grid;place-items:center;padding:72px max(5vw,16px) 64px;opacity:0;transform:translateY(40px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+.panel.on{opacity:1;transform:none;pointer-events:auto}
+.num{font:500 16px/1 Fraunces,Georgia,serif;font-style:italic;margin-bottom:12px}
+.panel h3{font-size:clamp(32px,6vw,52px);font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
+.panel p{font-size:clamp(16px,1.9vw,18px);margin:0 0 12px}
+.dots{position:absolute;right:max(2vw,10px);top:50%;transform:translateY(-50%);display:grid;gap:10px;z-index:5}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);transition:.3s}
+.dots i.on{background:#fff;transform:scale(1.5)}
+.progress{position:absolute;left:0;bottom:0;height:5px;background:rgba(255,255,255,.85);border-radius:0 9999px 9999px 0;z-index:5}
+/* I */
+.t1 .in{max-width:720px;background:#fff;color:#7f1d1d;border-radius:9999px;padding:clamp(40px,7vw,80px) clamp(44px,10vw,130px);text-align:center;box-shadow:0 30px 80px rgba(127,29,29,.25)}
+/* II */
+.t2 .in{max-width:640px;color:#fff}
+.t2 .grad{background:linear-gradient(137deg,#fda4af,#c4b5fd,#a5f3fc);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;font-size:clamp(18px,2.3vw,22px)!important;line-height:1.5}
+/* III */
+.t3 .in{max-width:620px;color:#fff;text-align:center}
+.t3 .counter{display:inline-flex;align-items:baseline;gap:10px;margin-top:20px;padding:16px clamp(24px,4vw,40px);border-radius:9999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6),0 24px 60px rgba(124,20,40,.35)}
+.t3 .counter b{font:800 clamp(44px,8vw,84px)/1 "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff,#fef08a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.t3 .counter small{font-weight:700;font-size:18px;opacity:.85}
+/* IV */
+.t4 .in{position:relative;max-width:620px;color:#3b0764}
+.t4 svg{position:absolute;pointer-events:none}
+/* V */
+.t5 .in{width:100%;max-width:980px;color:#7c2d12}
+.t5 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,4vw,48px)}
+.t5 figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.t5 .content{flex:1;background:rgba(255,255,255,.9);border-radius:28px;padding:clamp(22px,3.4vw,38px)}
+.t5 .content p{font-size:clamp(15px,1.7vw,17px)}
+.t5 .bwrap{flex:1;min-height:240px;border-radius:28px;background:rgba(255,255,255,.35);display:grid;place-items:center;overflow:hidden}
+.t5 .bwrap i{width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#fff1e6,#fdba74 50%,#fb7185);filter:blur(36px);animation:drift 12s ease-in-out infinite alternate}
+.t5 figcaption{font:italic 500 15px Fraunces,Georgia,serif;text-align:center}
+@media(max-width:640px){.t5 .pair{grid-template-columns:1fr}.t5 .bwrap{min-height:140px}.t5 .bwrap i{width:46%}}
+/* VI */
+.t6 .in{max-width:760px;color:#fff;text-align:center}
+.cta-flow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cta-flow button{background:#fff;color:#0e7490;box-shadow:0 8px 24px rgba(8,51,68,.25);transition:transform .2s,background .2s}
+.cta-flow button:hover{transform:translateY(-2px)}
+.cta-flow button.done{background:#0e7490;color:#fff}
+.cta-flow button.done::after{content:" ✓"}
+/* VII */
+.t7 .in{position:relative;max-width:640px;color:#2e1065}
+.fade{-webkit-mask-image:linear-gradient(#000 30%,transparent 92%);mask-image:linear-gradient(#000 30%,transparent 92%)}
+.wall{margin-top:-28px;position:relative;background:#fff;border-radius:28px;padding:26px;text-align:center;box-shadow:0 24px 60px rgba(46,16,101,.25)}
+.wall b{display:block;font-size:20px;margin-bottom:4px}
+.wall small{display:block;color:#6b6290;margin:6px 0 14px}
+.p-grad{background:linear-gradient(137deg,#8b5cf6,#ec4899);color:#fff;box-shadow:0 10px 28px rgba(139,92,246,.35)}
+.rest{display:none}.unlocked .rest{display:block}.unlocked .wall{display:none}.unlocked .fade{-webkit-mask-image:none;mask-image:none}
+/* VIII */
+.t8{place-items:center start}
+.t8 .head{max-width:560px;color:#fff;margin-bottom:26px}
+.track{display:flex;gap:20px;will-change:transform}
+.card{flex:none;width:min(300px,72vw);background:#fff;color:#164e63;border-radius:28px;padding:28px;box-shadow:0 20px 50px rgba(8,51,68,.25)}
+.card .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;margin-bottom:16px}
+.card h4{margin:0 0 6px;font-size:20px}
+.card p{font-size:15px!important;color:#3f6b78;margin:0!important}
+@media (max-height:520px){.panel{padding:44px max(5vw,16px) 28px}.panel h3{font-size:28px;margin-bottom:10px}.panel p{font-size:14px;margin-bottom:6px;line-height:1.45}.t1 .in{padding:24px 64px}.t3 .counter{margin-top:8px;padding:8px 22px}.t3 .counter b{font-size:36px}.t5 .bwrap{min-height:110px}.t8 .head{margin-bottom:12px}.card{padding:18px}}
+/* IX */
+.t9{padding:0}
+.t9 canvas{position:absolute;inset:0;width:100%;height:100%}
+.t9 .in{position:relative;max-width:560px;color:#fff;padding:0 max(5vw,16px);pointer-events:none}
+</style>
+<section id="tenets">
+  <div id="stage">
+    <div class="dots" id="dots"></div>
+    <div class="progress" id="prog"></div>
+
+    <article class="panel t1"><div class="in">
+      <p class="num">Principle I</p>
+      <h3>All corners are rounded</h3>
+      <p>Smoothists round every corner, including corners in text, in containers, and in the relationship between the reader and the page. The default radius is 9999 pixels.</p>
+      <p>If a corner appears square, it has not been rounded yet. Someone from the movement will round it.</p>
+      <p>Text set inside a pill wraps where the radius allows.</p>
+    </div></article>
+
+    <article class="panel t2"><div class="in">
+      <p class="num">Principle II</p>
+      <h3>Color is applied as a gradient</h3>
+      <p class="grad">Flat color is supported for legacy compatibility. New work uses a gradient. The gradient runs at 137 degrees, from a warm color to a cool one, and communicates that something is happening. This paragraph is set in a gradient over a gradient. Contrast ratios for this paragraph are available on request.</p>
+    </div></article>
+
+    <article class="panel t9"><canvas id="flock"></canvas><div class="in">
+      <p class="num">Principle III</p>
+      <h3>The page is never still</h3>
+      <p>Somewhere on the page, something is moving. Dots gather near the pointer and drift apart when it leaves.</p>
+      <p>On a device without a pointer, the dots move on their own, toward a pointer that is not there.</p>
+      <p>The motion does not indicate loading, progress, or state. It indicates that the page is open. If you hold still, the dots will find you.</p>
+    </div></article>
+
+    <article class="panel t3"><div class="in">
+      <p class="num">Principle IV</p>
+      <h3>The scroll belongs to the page</h3>
+      <p>When you scroll, the page receives your request and responds when it is ready. Some readers describe a feeling of being held. Others describe a feeling of being prevented. Both responses have been logged.</p>
+      <p>You have scrolled this far within the section:</p>
+      <div class="counter"><b id="scrollCount">0</b><small>px</small></div>
+    </div></article>
+
+    <article class="panel t4"><div class="in">
+      <svg style="top:-30px;left:-20px;width:110px" viewBox="0 0 110 40"><path d="M3 20q13-18 26 0t26 0 26 0 26 0" fill="none" stroke="#ec4899" stroke-width="6" stroke-linecap="round"/></svg>
+      <svg style="top:40px;right:-10px;width:120px" viewBox="0 0 60 60"><path d="M30 4 56 52H4z" fill="#facc15" opacity=".92"/></svg>
+      <svg style="top:44%;left:24%;width:140px" viewBox="0 0 70 36"><path d="M2 34a33 33 0 0 1 66 0z" fill="#06b6d4" opacity=".85"/></svg>
+      <svg style="bottom:-10px;left:42%;width:150px" viewBox="0 0 150 60"><g fill="#7c3aed"><circle cx="10" cy="10" r="5"/><circle cx="35" cy="10" r="5"/><circle cx="60" cy="10" r="5"/><circle cx="85" cy="10" r="5"/><circle cx="10" cy="35" r="5"/><circle cx="35" cy="35" r="5"/><circle cx="60" cy="35" r="5"/><circle cx="85" cy="35" r="5"/></g></svg>
+      <svg style="top:18%;right:22%;width:96px" viewBox="0 0 96 120"><circle cx="48" cy="22" r="18" fill="#fb7185"/><path d="M18 120V70q0-26 30-26t30 26v50z" fill="#a78bfa"/><path d="M76 70 96 40" stroke="#a78bfa" stroke-width="10" stroke-linecap="round"/></svg>
+      <p class="num">Principle V</p>
+      <h3>Every surface is accompanied</h3>
+      <p>Each section is accompanied by shapes: a squiggle, a triangle, a half-circle, a dotted grid. The shapes do not refer to anything.</p>
+      <p>A figure without a face points at a chart. The chart has no axes.</p>
+      <p>In this section the shapes have been placed above the text, at the same opacity used elsewhere.</p>
+    </div></article>
+
+    <article class="panel t5"><div class="in">
+      <p class="num">Principle VI</p>
+      <h3>The blob shares the stage</h3>
+      <div class="pair">
+        <figure><div class="content">
+          <p>Behind every section there is a blob. It is large, soft, and out of focus. For most of its history it has gone uncredited.</p>
+          <p>Smoothists celebrate the blob. It deserves equal recognition with the content: the same space, the same margins, and a caption of its own.</p>
+          <p>In this section the content and the blob are shown side by side, at the same size.</p>
+        </div><figcaption>Content</figcaption></figure>
+        <figure><div class="bwrap"><i></i></div><figcaption>Blob (Peach)</figcaption></figure>
+      </div>
+    </div></article>
+
+    <article class="panel t6"><div class="in">
+      <p class="num">Principle VII</p>
+      <h3>Every sentence is an action</h3>
+      <div class="cta-flow" id="ctas">
+        <button class="pill">Each sentence is a button.</button>
+        <button class="pill">Clicking a sentence confirms that you have read it.</button>
+        <button class="pill">There is no penalty for not clicking.</button>
+        <button class="pill">No record is kept of who did not click.</button>
+        <button class="pill">Get started.</button>
+        <button class="pill">Get started free.</button>
+        <button class="pill">Continue.</button>
+      </div>
+    </div></article>
+
+    <article class="panel t7"><div class="in" id="paywall">
+      <p class="num">Principle VIII</p>
+      <h3>The trial is complete</h3>
+      <div class="fade"><p>Every visitor receives fourteen days of full access to the manifesto. During this period all principles are available, including this one.</p>
+      <p>When the fourteen days end, the principles remain true, but you will no longer</p></div>
+      <div class="rest"><p>be informed of them. Most members choose to continue. Former members keep read-only access to their former membership.</p><p>Cancel anytime.</p></div>
+      <div class="wall">
+        <b>Continue reading with Smoothism Pro</b>
+        <small>$0 per month, billed annually · No credit card required</small>
+        <button class="pill p-grad" id="unlock">Start free trial</button>
+      </div>
+    </div></article>
+
+    <article class="panel t8"><div style="width:100%">
+      <div class="head">
+        <p class="num">Principle IX</p>
+        <h3>Features are equal</h3>
+        <p>A product has six features. Each is given the same space, the same icon size and the same number of words. None is more important than another.</p>
+      </div>
+      <div class="track" id="track"></div>
+    </div></article>
+
+  </div>
+</section>
+
+<style>
+#canon{background:light-dark(#f6f1ff,#1b1432)}
+#canon .wrap{max-width:1180px;margin:0 auto}
+#canon h2{font-size:clamp(32px,5vw,48px);font-weight:800;letter-spacing:-.02em;margin:8px 0 10px}
+.lede{color:var(--soft);max-width:60ch;margin:0 0 36px}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.work{display:block;color:inherit;text-decoration:none;background:var(--bg);border-radius:28px;overflow:hidden;box-shadow:0 14px 40px rgba(76,29,149,.1);transition:transform .25s,box-shadow .25s}
+.work:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(76,29,149,.18)}
+.work:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.work .sw{position:relative;aspect-ratio:16/10;overflow:hidden;background:#ede9fe}
+.work iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none}
+.enter{display:inline-block;margin-top:12px;font-weight:700;color:#7c3aed}
+.work .tx{padding:20px 22px 24px}
+.work h4{margin:0 0 2px;font-size:18px;line-height:1.25}
+.work .meta{font-size:13px;color:var(--soft);margin-bottom:10px}
+.work p{margin:0;font-size:15px}
+</style>
+<section class="band" id="canon"><div class="wrap">
+  <p class="label">The permanent collection</p>
+  <h2>The Smooth Canon</h2>
+  <p class="lede">Six works central to the tradition. Each has a room of its own. All works are unattributed and on continuous view.</p>
+  <div class="works" id="works"></div>
+</div></section>
+
+<style>
+#join{text-align:center;background:linear-gradient(137deg,#5eead4,#a78bfa 55%,#ff8a7a);color:#fff}
+#join h2{font-size:clamp(34px,6vw,52px);font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+#join form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+#join input{font:16px inherit;border:0;border-radius:9999px;padding:14px 22px;min-height:48px;width:min(340px,100%)}
+#joined{min-height:1.6em;margin-top:16px;font-weight:600}
+footer{text-align:center;padding:36px 16px;color:var(--soft);font-size:14px}
+</style>
+<section class="band" id="join">
+  <h2>Join 50,000+ Smoothists</h2>
+  <p>Practicing in every time zone. Rounding corners right now.</p>
+  <form id="jf"><input type="email" required placeholder="Enter your work email" aria-label="Work email"><button class="pill p-white">Get started</button></form>
+  <p id="joined" aria-live="polite"></p>
+</section>
+<footer>© 2024 The Smooth Movement Foundation · All corners rounded<br><span class="label">“We are not ironic.” The Smoothist Collective</span></footer>
+
+<script>
+{
+const panels=[...document.querySelectorAll('.panel')];
+const bgs=['linear-gradient(137deg,#ff6b6b,#ff9a8b)','linear-gradient(137deg,#f0abfc,#a78bfa 50%,#67e8f9)','linear-gradient(137deg,#0f0a2e,#312e81)','linear-gradient(137deg,#e11d48,#f97316 60%,#facc15)','linear-gradient(137deg,#fef3c7,#fbcfe8)','linear-gradient(137deg,#fff7ed,#fed7aa)','linear-gradient(137deg,#22d3ee,#0e7490)','linear-gradient(137deg,#ede9fe,#ddd6fe)','linear-gradient(137deg,#06b6d4,#3b82f6)'];
+const weights=[1,1,1.5,1,1,1,1,1,3];
+const total=weights.reduce((a,b)=>a+b,0);
+const sec=document.getElementById('tenets'),stage=document.getElementById('stage');
+const dots=document.getElementById('dots'),prog=document.getElementById('prog'),track=document.getElementById('track');
+sec.style.height=(total*100+100)+'svh';
+dots.innerHTML=panels.map(()=>'<i></i>').join('');
+const dotEls=[...dots.children];
+
+const feats=[
+ ['#fef3c7','M13 2 4 14h7l-1 8 9-12h-7z','#d97706','Fast','Everything is fast. Benchmarks are forthcoming.'],
+ ['#dbeafe','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 0c3 3 3 17 0 20m0-20c-3 3-3 17 0 20M2 12h20','#2563eb','Global','Available in all supported regions.'],
+ ['#fce7f3','M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z','#db2777','Intelligent','Intelligence is indicated by the sparkle.'],
+ ['#dcfce7','M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z','#16a34a','Secure','Protected by an industry-standard lock.'],
+ ['#ede9fe','M3 20h18M6 16l4-5 3 3 5-7','#7c3aed','Insights','A line that goes up and to the right.'],
+ ['#cffafe','M4 5h16v11H9l-5 4z','#0891b2','Collaborative','Others are here with you.']
+];
+track.innerHTML=feats.map(f=>`<div class="card"><div class="ic" style="background:${f[0]}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="${f[2]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${f[1]}"/></svg></div><h4>${f[3]}</h4><p>${f[4]}</p></div>`).join('');
+
+let cur=-1;
+const sc=document.getElementById('scrollCount');
+function update(){
+  const r=sec.getBoundingClientRect();
+  const span=sec.offsetHeight-innerHeight;
+  const p=Math.min(1,Math.max(0,-r.top/span));
+  prog.style.width=(p*100)+'%';
+  let u=p*total,idx=0,acc=0;
+  for(let i=0;i<weights.length;i++){if(u<acc+weights[i]||i===weights.length-1){idx=i;break}acc+=weights[i]}
+  const local=Math.min(1,Math.max(0,(u-acc)/weights[idx]));
+  if(idx!==cur){
+    panels.forEach((el,i)=>el.classList.toggle('on',i===idx));
+    dotEls.forEach((d,i)=>d.classList.toggle('on',i===idx));
+    stage.style.background=bgs[idx];cur=idx;
+  }
+  sc.textContent=Math.max(0,Math.round(-r.top)).toLocaleString();
+  if(idx===8){
+    const t=Math.min(1,Math.max(0,(local-.18)/.72));
+    const max=Math.max(0,track.scrollWidth-track.parentElement.clientWidth);
+    track.style.transform=`translateX(${-t*max}px)`;
+  }
+}
+addEventListener('scroll',update,{passive:true});
+addEventListener('resize',update);
+update();
+
+document.getElementById('ctas').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.classList.add('done')});
+document.getElementById('unlock').addEventListener('click',()=>document.getElementById('paywall').classList.add('unlocked'));
+
+const works=[
+ ['hero','Untitled Hero Section (Purple-Indigo)','Gradient on viewport · 2019 to present','A blob occupies the upper right. The headline is centered. The subtitle applies to any visitor who reads it.'],
+ ['pricing','Three-Tier Pricing Table with Badge','HTML and CSS · 2017 to present','The middle card is raised and marked Most Popular. The other two cards make the middle card possible. Visitors often stand in front of this work for some time and then choose the middle card.'],
+ ['blob','Background Blob No. 7 (Coral Study)','filter: blur(80px) · 2020 to present','The blob in its purest state. It is behind something. Conservators have not been able to determine what.'],
+ ['features','Six-Column Feature Grid','Icon set, sans-serif · 2018 to present','Six features of equal weight. No feature is first.'],
+ ['testimonials','Testimonial Stack (Gradient Avatars)','Placeholder portraiture · 2019 to present','Each face has been replaced by a gradient. The quotations are positive and signed with first names.'],
+ ['onboarding','Onboarding Checklist (2 of 4 Complete)','Progress component · 2021 to present','Two items are checked. Two are not. The work has remained at this stage since it was made, and the movement considers it finished.']
+];
+document.getElementById('works').innerHTML=works.map((w,i)=>`<a class="work" href="exhibits/${w[0]}.html"><div class="sw"><iframe src="exhibits/${w[0]}.html" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></div><div class="tx"><div class="meta">Room ${i+1}</div><h4>${w[1]}</h4><div class="meta">${w[2]}</div><p>${w[3]}</p><span class="enter">Enter the room →</span></div></a>`).join('');
+const fitThumbs=()=>document.querySelectorAll('.work .sw').forEach(s=>{const f=s.firstChild;f.style.transform=`scale(${s.clientWidth/1280})`});
+const tro=new ResizeObserver(fitThumbs);document.querySelectorAll('.work .sw').forEach(s=>tro.observe(s));
+
+/* Principle III: the flock */
+const cv=document.getElementById('flock'),cx=cv.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,ptr=null,ptrUntil=0,mode='drift',modeUntil=0,merged=-1;
+const N=innerWidth<600?90:160;
+const boids=Array.from({length:N},(_,i)=>({x:Math.random()*800,y:Math.random()*600,vx:Math.random()*4-2,vy:Math.random()*4-2,g:i%3,h:Math.random()}));
+function size(){const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);for(const b of boids){b.x=Math.random()*W;b.y=Math.random()*H}}
+const cro=new ResizeObserver(size);cro.observe(cv);
+const pane=cv.parentElement;
+function setPtr(e,ms){const r=cv.getBoundingClientRect();ptr={x:e.clientX-r.left,y:e.clientY-r.top};ptrUntil=performance.now()+ms}
+pane.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')setPtr(e,3000)});
+pane.addEventListener('pointerdown',e=>{setPtr(e,2500);if(e.pointerType!=='mouse')burst(ptr.x,ptr.y)});
+pane.addEventListener('pointerleave',()=>ptrUntil=0);
+function burst(x,y){for(const b of boids){const dx=b.x-x,dy=b.y-y,d=Math.hypot(dx,dy)+1;if(d<260){b.vx+=dx/d*7;b.vy+=dy/d*7}}}
+const paths=[t=>[.5+.38*Math.sin(t/2100),.5+.32*Math.sin(t/1300+1)],t=>[.5+.36*Math.cos(t/1700+2),.5+.3*Math.sin(t/2600)],t=>[.5+.4*Math.sin(t/3100+4),.5+.34*Math.cos(t/1900+3)]];
+function nextMode(t){
+  const r=Math.random();
+  mode=r<.3?'drift':r<.55?'merge':r<.8?'swirl':'scatter';
+  merged=Math.floor(Math.random()*3);
+  modeUntil=t+(mode==='scatter'?900:3500+Math.random()*3500);
+  if(mode==='scatter')burst(W*(.3+Math.random()*.4),H*(.3+Math.random()*.4));
+}
+function frame(t){
+  if(cur===2&&W){
+    if(t>modeUntil)nextMode(t);
+    const usePtr=ptr&&t<ptrUntil;
+    for(const b of boids){
+      let sx=0,sy=0,ax=0,ay=0,cxn=0,cyn=0,n=0;
+      for(const o of boids){if(o===b)continue;const dx=o.x-b.x,dy=o.y-b.y,d2=dx*dx+dy*dy;
+        if(d2<2500){if(d2<324){sx-=dx/(d2+1)*18;sy-=dy/(d2+1)*18}if(o.g===b.g||mode==='merge'){ax+=o.vx;ay+=o.vy;cxn+=o.x;cyn+=o.y;n++}}}
+      if(n){b.vx+=(ax/n-b.vx)*.05+(cxn/n-b.x)*.0015;b.vy+=(ay/n-b.vy)*.05+(cyn/n-b.y)*.0015}
+      b.vx+=sx*.6;b.vy+=sy*.6;
+      let tx,ty;
+      if(usePtr){tx=ptr.x;ty=ptr.y}else{const p=paths[mode==='merge'?merged:b.g](t);tx=p[0]*W;ty=p[1]*H}
+      const dx=tx-b.x,dy=ty-b.y,d=Math.hypot(dx,dy)+1;
+      const k=usePtr?.09:mode==='scatter'?0:.045;
+      b.vx+=dx/d*k*2;b.vy+=dy/d*k*2;
+      if(mode==='swirl'&&!usePtr){b.vx+=-dy/d*.22;b.vy+=dx/d*.22}
+      const m=40;if(b.x<m)b.vx+=.4;if(b.x>W-m)b.vx-=.4;if(b.y<m)b.vy+=.4;if(b.y>H-m)b.vy-=.4;
+      const sp=Math.hypot(b.vx,b.vy),max=usePtr?5:3.6,min=1.3;
+      if(sp>max){b.vx*=max/sp;b.vy*=max/sp}else if(sp<min){b.vx*=min/(sp||1);b.vy*=min/(sp||1)}
+      b.x+=b.vx;b.y+=b.vy;
+    }
+    cx.globalCompositeOperation='destination-out';cx.fillStyle='rgba(0,0,0,.28)';cx.fillRect(0,0,W,H);
+    cx.globalCompositeOperation='source-over';
+    for(const b of boids){const sp=Math.hypot(b.vx,b.vy);
+      cx.fillStyle=`hsl(${250+b.g*45+b.h*30} 95% ${68+b.h*12}% / .92)`;
+      cx.beginPath();cx.arc(b.x,b.y,2+b.h*2.5+sp*.35,0,7);cx.fill()}
+  }
+  if(!still)requestAnimationFrame(frame);
+}
+if(still){setTimeout(()=>{size();for(const b of boids){cx.fillStyle=`hsl(${250+b.g*45+b.h*30} 95% 72% / .9)`;cx.beginPath();cx.arc(b.x,b.y,3+b.h*3,0,7);cx.fill()}},300)}
+else requestAnimationFrame(frame);
+
+document.getElementById('jf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('joined').textContent='Thank you. You were already a member.';e.target.reset()});
+}
+</script>
+</body>
+</html>

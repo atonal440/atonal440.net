@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Room 1 · Untitled Hero Section</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&family=DM+Serif+Display&family=Archivo+Black&family=Space+Grotesk:wght@500&family=Nunito:wght@800&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shrine.css">
+<style>
+.hero{min-height:620px;background:linear-gradient(160deg,#1e1b4b,#4c1d95 50%,#6d28d9);color:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.hero .b{position:absolute;border-radius:50%;filter:blur(80px);animation:br 14s ease-in-out infinite alternate}
+@keyframes br{to{transform:translate(-40px,30px) scale(1.12)}}
+.nav{position:relative;display:flex;align-items:center;justify-content:space-between;padding:22px 32px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.logo i{width:26px;height:26px;border-radius:50%;background:linear-gradient(137deg,#f0abfc,#818cf8)}
+.links{display:flex;gap:26px;font-size:15px;opacity:.85}
+.nav .sm{border-radius:9999px;background:#fff;color:#4c1d95;padding:9px 18px;font-weight:700;font-size:14px}
+.copy{position:relative;flex:1;display:grid;place-items:center;text-align:center;padding:30px 24px 10px}
+.badge{display:inline-block;border-radius:9999px;padding:6px 14px;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);font-size:13px;margin-bottom:22px}
+.copy h2{font-size:clamp(38px,6vw,68px);font-weight:800;letter-spacing:-.03em;max-width:16ch;margin:0 auto}
+.copy p{max-width:44ch;margin:18px auto 28px;opacity:.85;font-size:18px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ctas span{border-radius:9999px;padding:14px 24px;font-weight:700}
+.p1{background:#fff;color:#4c1d95}.p2{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.trust{position:relative;text-align:center;padding:30px 20px 34px;font-size:13px;opacity:.75}
+.trust div{display:flex;justify-content:center;gap:clamp(18px,4vw,48px);flex-wrap:wrap;margin-top:12px;font-size:18px;opacity:.9}
+@media(max-width:640px){.links{display:none}}
+</style>
+</head>
+<body>
+<nav class="roombar"><a href="../index.html#canon">← The Smooth Canon</a><span class="where">Room 1 of 6</span><a href="pricing.html">Room 2 →</a></nav>
+<div class="plinth spot"><div class="object hero">
+  <div class="b" style="width:460px;height:460px;background:#c084fc;top:-120px;right:-80px"></div>
+  <div class="b" style="width:300px;height:300px;background:#38bdf8;bottom:-120px;left:10%;opacity:.5;animation-delay:-5s"></div>
+  <div class="nav"><div class="logo"><i></i>Product</div><div class="links"><span>Product</span><span>Solutions</span><span>Customers</span><span>Pricing</span></div><span class="sm">Get started</span></div>
+  <div class="copy"><div>
+    <span class="badge">New · Introducing AI ↗</span>
+    <h2>The platform for teams who work</h2>
+    <p>Everything you need to do what you do, all in one place, wherever you are.</p>
+    <div class="ctas"><span class="p1">Start for free</span><span class="p2">Book a demo</span></div>
+  </div></div>
+  <div class="trust">Trusted by teams at
+    <div><span style="font-family:'Archivo Black',sans-serif">Company</span><span style="font-family:'DM Serif Display',Georgia,serif;font-size:21px">Company</span><span style="font-family:'Space Grotesk',sans-serif;letter-spacing:.22em;text-transform:uppercase">Company</span><span style="font-family:Nunito,sans-serif;font-weight:800">company</span><span style="font-family:'Space Mono',monospace;font-weight:700">Company.</span></div></div>
+</div></div>
+
+<section class="label-wrap">
+  <div class="card-label">
+    <h1>Untitled Hero Section (Purple-Indigo)</h1>
+    <dl><dt>Date</dt><dd>2019 to present</dd><dt>Medium</dt><dd>Gradient on viewport</dd><dt>Size</dt><dd>100vh, responsive</dd><dt>Credit</dt><dd>Gift of everyone</dd></dl>
+  </div>
+  <div class="essay">
+    <h2>Above the fold</h2>
+    <p>This is the first thing anyone sees. It has been the first thing anyone sees since 2019, on several million websites at once, and it was installed here in its most typical form.</p>
+    <p>The headline names a group of people and says they work. The subtitle says the product contains everything. Both statements are true, and neither can be checked.</p>
+    <p>A blob sits in the upper right. A second, smaller blob sits lower left. The badge above the headline announces something new and links to it. What is new has changed many times. The badge has not.</p>
+    <h3>The logos</h3>
+    <p>The trust bar lists five companies. The names of the original companies have been lost. Their typefaces remain.</p>
+    <h3>Conservation note</h3>
+    <p>On many displays the gradient shows visible banding, most clearly in the lower third, where the violet steps down in bands rather than blending. The banding is considered intrinsic to the work and is not corrected. Reproductions without it are not displayed.</p>
+  </div>
+</section>
+<a class="next" href="pricing.html"><small>Next room</small><b>Three-Tier Pricing Table with Badge →</b></a>
+</body>
+</html>

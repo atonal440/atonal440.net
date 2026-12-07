@@ -16,6 +16,8 @@ template for them. Pieces don't use it.
       invisible_networks/2026/algossamer/
       invisible_networks/2026/bug_1729/
       dollposting/      index, then one page per piece
+    art/                list of pieces
+      smoothism/        manifesto, with exhibits/ for the six canon rooms
 
 ## The one rule
 
@@ -26,13 +28,17 @@ exit link, nothing pointing back. Anyone curious can walk up the tree.
 
 To add one: write the page, add one `<li>` to its collection index.
 
-## The two collections
+## The collections
 
 *Invisible Networks* pieces are found documents — each wears the skin of the
 system that produced it.
 
 *Dollposting* pieces are one-off treatments built to fit the writing, each
 signed and dated at the foot.
+
+*Art* holds pieces that aren't mainly writing. Smoothism is a collaboration
+with Claude and the one piece on the site with motion; its animations stop
+under `prefers-reduced-motion`.
 
 ## Conventions for a new piece
 
@@ -50,5 +56,5 @@ signed and dated at the foot.
   landscape window shrinks too. Hold the measure with
   `calc(<n>ch + 2 * var(--pad))`. Centre with auto block margins, never
   `align-items: center`, which strands the top of tall content off-screen.
-- No animation anywhere on the site, so nothing needs a reduced-motion
-  fallback. If you add some, it will.
+- No animation except in Smoothism, which honours reduced motion. Anything
+  else that adds some needs the same fallback.

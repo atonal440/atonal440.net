@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Room 4 · Six-Column Feature Grid</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shrine.css">
+<style>
+.fg{background:linear-gradient(180deg,#ecfeff,#e0f2fe);color:#0c4a6e;padding:52px 32px;min-height:620px}
+.fg .eye{text-align:center;color:#0891b2;font-weight:700;font-size:14px}
+.fg h2{text-align:center;font-size:clamp(30px,4.5vw,44px);font-weight:800;letter-spacing:-.02em;margin:8px auto 36px;max-width:20ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:1040px;margin:0 auto}
+.f{background:#fff;border-radius:24px;padding:26px;box-shadow:0 8px 24px rgba(8,51,68,.07)}
+.f .ic{width:50px;height:50px;border-radius:16px;display:grid;place-items:center;margin-bottom:14px}
+.f h3{font-size:18px;margin-bottom:6px}
+.f p{margin:0;font-size:14.5px;color:#3f6b78}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="roombar"><a href="blob.html">← Room 3</a><span class="where">Room 4 of 6</span><a href="testimonials.html">Room 5 →</a></nav>
+<div class="plinth spot"><div class="object fg">
+  <div class="eye">Features</div>
+  <h2>Everything you need, nothing you don’t</h2>
+  <div class="grid" id="g"></div>
+</div></div>
+
+<section class="label-wrap">
+  <div class="card-label">
+    <h1>Six-Column Feature Grid (Icon Variant)</h1>
+    <dl><dt>Date</dt><dd>2018 to present</dd><dt>Medium</dt><dd>Line icons, sans-serif, CSS grid</dd><dt>Size</dt><dd>Six units</dd><dt>Credit</dt><dd>Gift of everyone</dd></dl>
+  </div>
+  <div class="essay">
+    <h2>A perfect equality</h2>
+    <p>Six features sit in two rows of three. Each has an icon of the same size in a tile of the same radius, a title of one word, and a sentence of about the same length. No feature is larger than another. No feature is first, though one is in the top left.</p>
+    <p>The arrangement is often described as democratic. A product has many features of very different importance. In the grid they are the same size.</p>
+    <p>The icons belong to a shared set: a lightning bolt, a globe, a sparkle, a lock, a rising line, a speech bubble. Together they cover the main things a product can promise: speed, reach, intelligence, safety, growth, and other people.</p>
+    <h3>Recent developments</h3>
+    <p>Since about 2024 the six-unit grid has increasingly been replaced by the bento, in which the compartments are of unequal size. The museum regards the bento as a later, more anxious period of the same tradition.</p>
+    <h3>Conservation note</h3>
+    <p>The sparkle icon has changed meaning twice since the work was made. It is always something new.</p>
+  </div>
+</section>
+<a class="next" href="testimonials.html"><small>Next room</small><b>Testimonial Stack (Gradient Avatars) →</b></a>
+<script>
+{const F=[['#fef3c7','#d97706','M13 2 4 14h7l-1 8 9-12h-7z','Fast','Built for speed at every step.'],
+['#dbeafe','#2563eb','M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 0c3 3 3 17 0 20m0-20c-3 3-3 17 0 20M2 12h20','Global','Available in 40+ regions worldwide.'],
+['#fce7f3','#db2777','M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z','Intelligent','AI that works the way you do.'],
+['#dcfce7','#16a34a','M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z','Secure','Enterprise-grade security by default.'],
+['#ede9fe','#7c3aed','M3 20h18M6 16l4-5 3 3 5-7','Insights','Real-time analytics for every team.'],
+['#cffafe','#0891b2','M4 5h16v11H9l-5 4z','Collaborative','Work together with the people you already work with.']];
+document.getElementById('g').innerHTML=F.map(f=>`<div class="f"><div class="ic" style="background:${f[0]}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="${f[1]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${f[2]}"/></svg></div><h3>${f[3]}</h3><p>${f[4]}</p></div>`).join('');}
+</script>
+</body>
+</html>
