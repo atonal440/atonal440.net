@@ -1,4 +1,4 @@
-:root{color-scheme:light dark;--wall:light-dark(#fbf8f3,#16121f);--ink:light-dark(#1d1638,#f1ecfb);--soft:light-dark(#6b6290,#b3a9d4);--rule:light-dark(#e6dfd3,#2d2640)}
+:root{color-scheme:light dark;--wall:light-dark(#fbf8f3,#16121f);--ink:light-dark(#1d1638,#f1ecfb);--soft:light-dark(#6b6290,#b3a9d4);--rule:light-dark(#e6dfd3,#2d2640);--glow:light-dark(rgba(255,222,160,.55),rgba(232,222,255,.10))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
@@ -11,7 +11,7 @@ a{color:inherit}
 .object{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(40,20,90,.35),0 0 0 1px var(--rule)}
 .spot{position:relative}
 html{overflow-x:clip}
-.spot::before{content:"";position:absolute;inset:-40px 0 auto;height:200px;background:radial-gradient(ellipse at 50% 0,rgba(255,240,200,.35),transparent 70%);pointer-events:none}
+.spot::before{content:"";position:absolute;top:0;left:10%;right:10%;height:clamp(120px,22vw,220px);background:radial-gradient(ellipse 60% 100% at 50% 0,var(--glow),transparent 75%);pointer-events:none}
 .label-wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,72px);max-width:1100px;margin:0 auto;padding:clamp(40px,6vw,88px) max(4vw,16px)}
 .card-label{border-top:2px solid var(--ink);padding-top:16px;font-size:14px;align-self:start}
 .card-label h1{font:500 24px/1.2 Fraunces,Georgia,serif;margin-bottom:10px}
