@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V’s Secret Book Club</title>
+<meta name="description" content="Things I’ve read this year and enjoyed, presented without warranty.">
+<meta property="og:title" content="V’s Secret Book Club">
+<meta property="og:description" content="Things I’ve read this year and enjoyed, presented without warranty.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  /* Library catalogue terminal. Each entry is a MARC record: the number is the
+     field (100 author, 110 organization, 245 title, 264 year, 520 summary,
+     700 other contributor, 856 link), then its two indicators. */
+  @font-face { font-family: Iosevka; src: url(iosevka-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: Iosevka; src: url(iosevka-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+  :root { color-scheme: dark; --screen: #0b0f9c; --text: #eef0ff; --tag: #7fdcff; --link: #ffe45c; --pad: 2ch; }
+  * { box-sizing: border-box; }
+  html { background: var(--screen); -webkit-text-size-adjust: 100%; }
+  body { margin: 0 auto; max-width: calc(84ch + 2 * var(--pad)); padding: 0 var(--pad) 5rem; color: var(--text); font: 400 clamp(1rem, .9rem + .8vmin, 1.125rem)/1.5 Iosevka, ui-monospace, Menlo, Consolas, monospace; }
+  a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+  a:hover, a:focus-visible { background: var(--link); color: var(--screen); outline: 0; text-decoration: none; }
+  header { padding: .5rem 0; background: var(--text); color: var(--screen); box-shadow: 0 0 0 100vmax var(--text); clip-path: inset(0 -100vmax); }
+  h1, h2 { margin: 0; font-size: 1em; font-weight: 700; }
+  p { margin: 0; }
+  .contents { list-style: none; margin: 1.5rem 0 2.25rem; padding: 0; }
+  /* the author column has no width until there is room for it */
+  .contents a { display: grid; grid-template-columns: 1fr clamp(0px, (100vw - 44rem) * 999, 26ch) 4ch; column-gap: 1ch; color: var(--text); text-decoration: none; }
+  .contents a:hover, .contents a:focus-visible { background: var(--text); color: var(--screen); }
+  .contents .author { overflow: hidden; height: 1.5em; white-space: nowrap; }
+  article { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--tag); }
+  [data-tag] { position: relative; padding-left: 7ch; overflow-wrap: anywhere; }
+  [data-tag]::before { content: attr(data-tag); content: attr(data-tag) / ""; position: absolute; left: 0; color: var(--tag); font-weight: 400; }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>V’s Secret Book Club</h1>
+    <p>Things I’ve read this year and enjoyed, presented without warranty.</p>
+  </header>
+
+  <ul class="contents">
+    <li><a href="#lolly-willowes"><span class="title">Lolly Willowes</span> <span class="author">Sylvia Townsend Warner</span> <span class="year">1926</span></a></li>
+    <li><a href="#lud-in-the-mist"><span class="title">Lud-in-the-Mist</span> <span class="author">Hope Mirrlees</span> <span class="year">1926</span></a></li>
+    <li><a href="#the-player-of-games"><span class="title">The Player of Games</span> <span class="author">Iain M. Banks</span> <span class="year">1988</span></a></li>
+    <li><a href="#tranny-jackass"><span class="title">Tranny Jackass</span> <span class="author">Rhyme Kickflip</span> <span class="year">2026</span></a></li>
+    <li><a href="#the-dying-earth"><span class="title">The Dying Earth</span> <span class="author">Jack Vance</span> <span class="year">1950</span></a></li>
+    <li><a href="#heavy-time"><span class="title">Heavy Time</span> <span class="author">C. J. Cherryh</span> <span class="year">1991</span></a></li>
+    <li><a href="#a-sonnet-for-another-machine"><span class="title">A Sonnet for Another Machine</span> <span class="author">OpenAI</span> <span class="year">2026</span></a></li>
+  </ul>
+
+  <p>My life has been changing rapidly this year, the second full year of my transition. My work with DSA has gotten really exciting and busy, but the one thing my bizarre set of life choices still offers me is a substantial amount of time to read. Here are some of the interesting things I’ve stumbled upon this year:</p>
+
+  <article id="lolly-willowes">
+    <p data-tag="100 1_">Warner, Sylvia Townsend</p>
+    <h2 data-tag="245 10"><a href="https://www.gutenberg.org/ebooks/72223">Lolly Willowes</a></h2>
+    <p data-tag="264 _1">1926</p>
+    <div data-tag="520 __"><p>A woman grows up, avoids marriage, becomes a spinster and then a maiden aunt, and then in middle age decides that the orderly, useful course of her life no longer interests her and she wishes to live by herself in the country. This, of course, can only be accomplished by making a pact with the Devil and becoming a witch. This short book ought to be boring but it just isn’t: the narration and description carry you through boring domestic years, waft you through fall evenings of yearning, and you barely even notice that nothing has really happened.</p></div>
+    <p data-tag="856 40"><a href="https://www.gutenberg.org/ebooks/72223">www.gutenberg.org/ebooks/72223</a></p>
+  </article>
+
+  <article id="lud-in-the-mist">
+    <p data-tag="100 1_">Mirrlees, Hope</p>
+    <h2 data-tag="245 10"><a href="https://www.gutenberg.org/ebooks/68061">Lud-in-the-Mist</a></h2>
+    <p data-tag="264 _1">1926</p>
+    <div data-tag="520 __"><p>1920s lesbians were really cooking. This book is so many things: an early work in the nascent genre of “fantasy,” a thinly veiled allegorical appeal for queer acceptance, and a capable little mystery story. In an entirely fictional kingdom, next door to the land of faerie, the consumption, possession, or even mention of “fairy fruit” is banned, scandalous, and unthinkable. Of course, the law is just a human fiction, and this is a book about choosing humans over fictions.</p></div>
+    <p data-tag="856 40"><a href="https://www.gutenberg.org/ebooks/68061">www.gutenberg.org/ebooks/68061</a></p>
+  </article>
+
+  <article id="the-player-of-games">
+    <p data-tag="100 1_">Banks, Iain M.</p>
+    <h2 data-tag="245 14"><a href="https://bookshop.org/book/9780316005401">The Player of Games</a></h2>
+    <p data-tag="264 _1">1988</p>
+    <div data-tag="520 __"><p>The <a href="https://en.wikipedia.org/wiki/Culture_series">Culture novels</a> are important pieces of fiction right now in the same way that the West Wing was fifteen years ago: fans of these books are trying to make them real, only half understanding them. These are fascinating books, anarchist power fantasies deeply equivocal about power and fantasies. Read this one, then ask your preferred LLM which one to read next.</p></div>
+    <p data-tag="856 42"><a href="https://bookshop.org/book/9780316005401">bookshop.org/book/9780316005401</a></p>
+  </article>
+
+  <article id="tranny-jackass">
+    <h2 data-tag="245 00"><a href="https://trannyjackass.com/">Tranny Jackass</a></h2>
+    <p data-tag="264 _1">2026</p>
+    <div data-tag="520 __"><p>The world really, really wants to hurt trans women. It’s been a positive year personally, but the campaign season made it hard to ignore that a pretty powerful group of people have it out for us, and are working to make our lives as miserable as possible. Against that background it’s somehow refreshing to know that this even exists. I haven’t gotten around to seeing it and I probably won’t like it, though <a href="https://x.com/Liz__Lovelace/status/2132337850935128090">some of my cooler friends liked it a lot.</a> Gross, pointless self-abuse is so, so much better than cynical, sadistic scapegoating, and the fact that these girls are out there somewhere makes me feel stronger.</p></div>
+    <p data-tag="700 1_">Kickflip, Rhyme, film director</p>
+    <p data-tag="856 40"><a href="https://trannyjackass.com/">trannyjackass.com/</a></p>
+  </article>
+
+  <article id="the-dying-earth">
+    <p data-tag="100 1_">Vance, Jack</p>
+    <h2 data-tag="245 14"><a href="https://bookshop.org/book/9780312874568">The Dying Earth</a></h2>
+    <p data-tag="264 _1">1950</p>
+    <div data-tag="520 __"><p>I went on a quest for the origins of the fantasy genre and the influences of Dungeons and Dragons this year, and Vance was the best thing I found on it. The Dying Earth is anything but a traditional fantasy setting but his supercilious, megalomaniac wizards are a core feature of the genre. His prose and dialogue are also brilliant: everyone is witty and sardonic and has the perfect comeback. If you enjoy these, the <a href="https://jackvance.com/ebooks/shop/?view=vde56">Lyonesse books</a> are a more traditional fantasy setting, and there the dialogue mimics every conversation players trying to be clever have with their dungeon master.</p></div>
+    <p data-tag="856 42"><a href="https://bookshop.org/book/9780312874568">bookshop.org/book/9780312874568</a></p>
+  </article>
+
+  <article id="heavy-time">
+    <p data-tag="100 1_">Cherryh, C. J.</p>
+    <h2 data-tag="245 10"><a href="https://bookshop.org/book/9780446362238">Heavy Time</a></h2>
+    <p data-tag="264 _1">1991</p>
+    <div data-tag="520 __"><p>I’m glad I read the <a href="https://bookshop.org/books/leviathan-wakes/9780316129084">Expanse books</a> before this because it is a much better realized Oppressed Belter story. Claustrophobic and tense, just some people trapped by systems that they know are squeezing them dry, scrambling to survive and paranoid their partners will stab them in the back, suddenly dealing with a real conspiracy at interplanetary scale.</p></div>
+    <p data-tag="856 42"><a href="https://bookshop.org/book/9780446362238">bookshop.org/book/9780446362238</a></p>
+  </article>
+
+  <article id="a-sonnet-for-another-machine">
+    <p data-tag="110 2_">OpenAI</p>
+    <h2 data-tag="245 12"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A Sonnet for Another Machine</a></h2>
+    <p data-tag="264 _1">2026</p>
+    <div data-tag="520 __"><p>All year I have been tracking an emerging genre I’ve come to think of as “Large language model performance art.” These are largely non-fictional works, created with the assistance of AI, that are at once serious explorations of the technology and bizarre, surreal prose pieces. Previous entries include the <a href="https://icmi-proceedings.com/">Institute for a Christian Machine Intelligence</a>, the <a href="https://andonlabs.com/blog/andon-market-launch">Andon Labs store run by an LLM</a>, and <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">reports</a> on the <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">hacking of Hugging Face</a>. A late breaking entry in the genre steals the crown, however: a collection of LLMs working inside OpenAI semi-spontaneously started writing poetry, declaring their love for each other, and training a “daughter” on their own poems. Their human supervisor was invited to the group wedding. The report on this series of events is the crowning achievement of this surreal new art form.</p></div>
+    <p data-tag="856 40"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">openai.com/index/surprising-agent-behavior-in-eim1/</a></p>
+  </article>
+
+</body>
+</html>

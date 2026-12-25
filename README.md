@@ -16,6 +16,7 @@ template for them. Pieces don't use it.
       invisible_networks/2026/algossamer/
       invisible_networks/2026/bug_1729/
       dollposting/      index, then one page per piece
+      secret_book_club/2026/
     art/                list of pieces
       smoothism/        manifesto, with exhibits/ for the six canon rooms
 
