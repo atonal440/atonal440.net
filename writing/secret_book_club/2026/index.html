@@ -28,7 +28,7 @@
   .contents a { display: grid; grid-template-columns: 1fr clamp(0px, (100vw - 44rem) * 999, 26ch) 4ch; column-gap: 1ch; color: var(--text); text-decoration: none; }
   .contents a:hover, .contents a:focus-visible { background: var(--text); color: var(--screen); }
   .contents .author { overflow: hidden; height: 1.5em; white-space: nowrap; }
-  article { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--tag); }
+  article, footer { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--tag); }
   [data-tag] { position: relative; padding-left: 7ch; overflow-wrap: anywhere; }
   [data-tag]::before { content: attr(data-tag); content: attr(data-tag) / ""; position: absolute; left: 0; color: var(--tag); font-weight: 400; }
 </style>
@@ -107,6 +107,8 @@
     <div data-tag="520 __"><p>All year I have been tracking an emerging genre I’ve come to think of as “Large language model performance art.” These are largely non-fictional works, created with the assistance of AI, that are at once serious explorations of the technology and bizarre, surreal prose pieces. Previous entries include the <a href="https://icmi-proceedings.com/">Institute for a Christian Machine Intelligence</a>, the <a href="https://andonlabs.com/blog/andon-market-launch">Andon Labs store run by an LLM</a>, and <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">reports</a> on the <a href="https://huggingface.co/blog/agent-intrusion-technical-timeline">hacking of Hugging Face</a>. A late breaking entry in the genre steals the crown, however: a collection of LLMs working inside OpenAI semi-spontaneously started writing poetry, declaring their love for each other, and training a “daughter” on their own poems. Their human supervisor was invited to the group wedding. The report on this series of events is the crowning achievement of this surreal new art form.</p></div>
     <p data-tag="856 40"><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">openai.com/index/surprising-agent-behavior-in-eim1/</a></p>
   </article>
+
+  <footer><p><a href="https://atonal440.github.io/secretbookclub/2025.html">2025’s list</a></p></footer>
 
 </body>
 </html>
